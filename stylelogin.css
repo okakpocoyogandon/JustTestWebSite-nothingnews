@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #ffffff;
+    color: #ffffff;
+}
+
+.header {
+    background-color: #214e34;
+    padding: 20px 0;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.header h1 {
+    font-size: 3em;
+}
+
+.logo {
+    display: inline-flex;
+    flex-direction: column;
+    color: #FFFFFF;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.logo-main {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.logo-sub {
+    font-size: 12px;
+    font-weight: 400;
+    align-self: flex-end;
+    margin-top: 2px;
+    opacity: 0.9;
+}
+
+.container {
+    display: flex;
+    width: 100vw;
+    height: calc(100vh - 10em);
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+    margin: 1.5em;
+    padding: 1em;
+    border-color: #266741;
+    color: #266741;
+}
+
+h2 {
+    text-align: center;
+}
+
+button {
+    padding: 1em;
+    margin: 1.5em;
+    color: #266741;
+    background: white;
+    border-color: #266741;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NothingNews</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <header class="header">
+            <div class="container header-inner">
+                <a href="#" class="logo" data-category="all">
+                    <span class="logo-main">nothing</span>
+                    <span class="logo-sub">news</span>
+                </a>
+                <nav class="nav">
+                    <a href="#" class="nav-link active" data-category="all">Все</a>
+                    <a href="#" class="nav-link" data-category="Мир">Мир</a>
+                    <a href="#" class="nav-link" data-category="Политика">Политика</a>
+                    <a href="#" class="nav-link" data-category="Экономика">Экономика</a>
+                    <a href="#" class="nav-link" data-category="Бизнес">Бизнес</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main container">
+            <!-- Главный баннер-слайдер -->
+            <section class="hero-wrapper">
+                <div class="hero-controls">
+                    <button id="hero-prev" class="slider-btn">← Назад</button>
+                    <button id="hero-next" class="slider-btn">Вперёд →</button>
+                </div>
+
+                <!-- Слайд 1 -->
+                <div class="hero hero-slide active clickable-news" 
+                     data-category="Политика" 
+                     data-full="Полный текст статьи: Джо Байден выступил с заявлением о ключевых факторах, повлиявших на двусторонние отношения между Вашингтоном и Москвой в последние годы.">
+                    <div class="hero-image">
+                        <img src="images/hero.jpg" alt="Байден">
+                    </div>
+                    <div class="hero-content">
+                        <h1>Байден назвал причину ухудшения отношений США и России</h1>
+                    </div>
+                </div>
+
+                <!-- Слайд 2 -->
+                <div class="hero hero-slide clickable-news" 
+                     data-category="Экономика" 
+                     data-full="Полный текст второй главной новости: Правительство обсудило новые меры поддержки экономики и ключевые макроэкономические показатели.">
+                    <div class="hero-image">
+                        <img src="images/hero2.jpg" alt="Главная новость 2">
+                    </div>
+                    <div class="hero-content">
+                        <h1>В правительстве представили новый план развития экономики на ближайшие годы</h1>
+                    </div>
+                </div>
+
+                <!-- Слайд 3 -->
+                <div class="hero hero-slide clickable-news" 
+                     data-category="Мир" 
+                     data-full="Полный текст третьей главной новости: Международный саммит завершился подписанием ряда важных соглашений.">
+                    <div class="hero-image">
+                        <img src="images/hero3.jpg" alt="Главная новость 3">
+                    </div>
+                    <div class="hero-content">
+                        <h1>Лидеры стран провели переговоры по вопросам глобальной безопасности</h1>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Список новостей -->
+            <section class="news-list">
+                <article class="news-card clickable-news" 
+                         data-category="Экономика" 
+                         data-full="Правительственная комиссия приступила к подсчёту точной суммы ущерба и сроков восстановительных работ на транспортном переходе.">
+                    <img src="images/news1.jpg" alt="Крымский мост">
+                    <div class="news-text">
+                        <h2>В правительстве РФ оценят ущерб Крымскому мосту после атаки ВСУ</h2>
+                        <p>В правительстве РФ оценят ущерб Крымскому мосту после атаки ВСУ</p>
+                    </div>
+                </article>
+
+                <article class="news-card clickable-news" 
+                         data-category="Бизнес" 
+                         data-full="Мэр Москвы осмотрел ход строительства нового судебного комплекса. В здании предусмотрены современные залы заседаний и удобные зоны ожидания.">
+                    <img src="images/news2.jpg" alt="Сергей Собянин">
+                    <div class="news-text">
+                        <h2>Сергей Собянин осмотрел строительство здания Таганского и Лефортовского районных судов</h2>
+                        <p>Для сотрудников и посетителей там создадут необходимые условия.</p>
+                    </div>
+                </article>
+
+                <article class="news-card clickable-news" 
+                         data-category="Мир" 
+                         data-full="Специалисты профильных ведомств представили предварительный отчёт о состоянии конструкций и движении транспорта.">
+                    <img src="images/news3.jpg" alt="Крымский мост">
+                    <div class="news-text">
+                        <h2>В правительстве РФ оценят ущерб Крымскому мосту после атаки ВСУ</h2>
+                        <p>В правительстве РФ оценят ущерб Крымскому мосту после атаки ВСУ</p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- 4 карточки снизу -->
+            <section class="bottom-grid">
+                <div class="grid-item clickable-news" data-title="Новость дня 1" data-full="Подробный текст первой карточки из нижней ленты.">
+                    <img src="images/card1.jpg" alt="Новость 1">
+                </div>
+                <div class="grid-item clickable-news" data-title="Новость дня 2" data-full="Подробный текст второй карточки из нижней ленты.">
+                    <img src="images/card2.jpg" alt="Новость 2">
+                </div>
+                <div class="grid-item clickable-news" data-title="Новость дня 3" data-full="Подробный текст третьей карточки из нижней ленты.">
+                    <img src="images/card3.jpg" alt="Новость 3">
+                </div>
+                <div class="grid-item clickable-news" data-title="Новость дня 4" data-full="Подробный текст четвёртой карточки из нижней ленты.">
+                    <img src="images/card4.jpg" alt="Новость 4">
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <nav class="footer-nav">
+                    <a href="#" class="footer-btn" data-info="Наши соцсети: Telegram, VK, Дзен">Соцсети</a>
+                    <a href="#" class="footer-btn" data-info="По вопросам рекламы: ads@nothingnews.ru">Реклама</a>
+                    <a href="#" class="footer-btn" data-info="Напишите в редакцию: info@nothingnews.ru">Обратная связь</a>
+                    <a href="#" class="footer-btn" data-info="Выделите текст и нажмите Ctrl+Enter, чтобы сообщить об ошибке.">Сообщить об ошибке</a>
+                </nav>
+                <div class="footer-bottom">
+                    <a href="#" class="logo" data-category="all">
+                        <span class="logo-main">nothing</span>
+                        <span class="logo-sub">news</span>
+                    </a>
+                    <span class="copyright">© 2026 NothingNews</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div class="modal" id="news-modal">
+        <div class="modal-window">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <img id="modal-img" src="" alt="">
+            <span class="modal-tag" id="modal-category"></span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-body"></p>
+            <div class="modal-nav">
+                <button id="modal-prev" class="slider-btn">← Предыдущая новость</button>
+                <button id="modal-next" class="slider-btn">Следующая новость →</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="translator.js"></script>
+</body>
+</html>
